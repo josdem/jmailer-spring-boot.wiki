@@ -4,8 +4,8 @@ application-DEVELOPMENT.yml
 
 ```yml
 email:
-  username: soporte@techminds.com.mx
-  password: T3chminds2016
+  username: user@email.com
+  password: password
   template: message.ftl
   subject: Hello from Spring Boot!
 ```
