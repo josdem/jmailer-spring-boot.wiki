@@ -6,4 +6,9 @@ email:
   password: password
   template: message.ftl
   subject: Hello from Spring Boot!
+  contact: joseluis.delacruz@gmail.com
+  redirect: http://josdem.io/flyer/jmailer
+spring:
+  messages:
+    basename: i18n/messages
 ```
