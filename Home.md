@@ -1,2 +1,2 @@
-* [[Configure]]
+* [[Configuration]]
 * [[Run]]
