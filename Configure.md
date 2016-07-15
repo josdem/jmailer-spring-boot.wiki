@@ -2,8 +2,8 @@ In order to run the application you need to create an YAML file called applicati
 
 ```yml
 email:
-  username: contact@josdem.io
-  password: s1st3mailer
+  username: user@email.com
+  password: password
   template: message.ftl
   subject: Hello from Spring Boot!
 ```
