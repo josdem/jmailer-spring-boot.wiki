@@ -1,6 +1,4 @@
-Create in your ${home} path an .spring directory
-
-application-DEVELOPMENT.yml
+Create in your ${home} path an .jmailer directory, and create a file called: application-DEVELOPMENT.yml with this content:
 
 ```yml
 email:
