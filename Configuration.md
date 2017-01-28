@@ -2,13 +2,16 @@ In order to run the application you need to create an YAML file called applicati
 
 ```yml
 email:
-  username: user@email.com
-  password: password
+  username: contact@josdem.io
+  password: s1st3mailer
   template: message.ftl
   subject: Hello from Spring Boot!
   contact: joseluis.delacruz@gmail.com
   redirect: http://josdem.io/flyer/jmailer
 spring:
   messages:
-    basename: i18n/messages
+    basename: i18n/message
+  activemq:
+    packages:
+      trusted: com.jos.dem.jmailer
 ```
