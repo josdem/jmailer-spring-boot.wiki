@@ -4,7 +4,7 @@ In order to run the application you need to create an YAML file called applicati
 email:
   username: email
   password: password
-  subject: Hello from Spring Boot!
+  subject: Hello from Jmailer!
   contact: joseluis.delacruz@gmail.com
   redirect: http://josdem.io/flyer/jmailer
 spring:
