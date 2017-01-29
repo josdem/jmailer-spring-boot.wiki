@@ -13,4 +13,6 @@ spring:
   activemq:
     packages:
       trusted: com.jos.dem.jmailer
+server:
+  port: 8081
 ```
