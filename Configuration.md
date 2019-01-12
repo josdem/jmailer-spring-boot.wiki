@@ -1,18 +1,22 @@
 In order to run the application you need to create an YAML file called application-development.yml in $HOME/.jmailer with the following structure:
 
-```yml
+```yaml
 email:
   username: email
   password: password
   subject: Hello from Jmailer!
   contact: joseluis.delacruz@gmail.com
-  redirect: http://josdem.io/flyer/jmailer
+  redirect: https://josdem.io/flyer/jmailer
+  whitelist: http://localhost:8080/
+  blacklist: 180.76.15.
+  homeRequestURL: http://localhost:8080/
 spring:
   messages:
-    basename: i18n/message
+    basename: i18n/messages
+  logging:
+    file: jmailer.log
   activemq:
     packages:
       trusted: com.jos.dem.jmailer
-server:
-  port: 8081
+token: token
 ```
