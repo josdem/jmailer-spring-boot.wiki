@@ -18,11 +18,11 @@ spring:
   activemq:
     packages:
       trusted: com.jos.dem.jmailer
-token: token
 api:
   version: 1.0.0
   title: Spring Boot Swagger
   basePackage: com.jos.dem.swagger
   description: Automated JSON API documentation for API's built with Spring
   terms: https://josdem.io/
+token: token
 ```
