@@ -18,6 +18,9 @@ spring:
   activemq:
     packages:
       trusted: com.jos.dem.jmailer
+  mvc:
+    pathmatch:
+      matching-strategy: ANT_PATH_MATCHER
 api:
   version: 1.0.0
   title: Spring Boot Swagger
