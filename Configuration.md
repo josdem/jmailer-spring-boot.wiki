@@ -31,3 +31,6 @@ api:
   terms: https://josdem.io/
 token: token
 ```
+
+Where:
+- `spamTokens` is a token list to filter unwanted spam
