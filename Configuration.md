@@ -33,4 +33,4 @@ token: token
 ```
 
 Where:
-- `spamTokens` is a token list to filter unwanted spam
+- `spamTokens` is a token list to filter unwanted spam on the email's body
