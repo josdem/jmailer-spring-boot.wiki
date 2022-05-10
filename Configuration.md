@@ -10,6 +10,8 @@ email:
   whitelist: http://localhost:8080/
   blacklist: 180.76.15.
   homeRequestURL: http://localhost:8080/
+  spamTokens:
+    - one
 spring:
   messages:
     basename: i18n/messages
