@@ -29,7 +29,6 @@ api:
   basePackage: com.jos.dem.swagger
   description: Automated JSON API documentation for API's built with Spring
   terms: https://josdem.io/
-token: token
 ```
 
 Where:
