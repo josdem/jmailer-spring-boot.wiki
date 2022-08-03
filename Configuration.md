@@ -1,4 +1,4 @@
-In order to run the application you need to create an YAML file called `application-development.yaml` in `$HOME/.jmailer` with the following structure:
+In order to run the application you need to create an YAML file called `application-development.yml` in `$HOME/.jmailer` with the following structure:
 
 ```yaml
 email:
