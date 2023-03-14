@@ -12,6 +12,8 @@ email:
   homeRequestURL: http://localhost:8080/
   spamTokens:
     - one
+  spamNames:
+    - one
 spring:
   messages:
     basename: i18n/messages
@@ -33,3 +35,4 @@ api:
 
 Where:
 - `spamTokens` is a token list to filter unwanted spam on the email's body
+- `spamNames` is a token list to filter unwanted spam sender's name
