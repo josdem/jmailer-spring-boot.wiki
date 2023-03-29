@@ -5,5 +5,6 @@ gradle -Dtoken=userToken -Dspring.config.location=$HOME/.jmailer/application-dev
 
 To run the tests:
 ```
+gradle -Dtoken=userToken -Dspring.config.location=$HOME/.jmailer/application-development.yml :services:test
 gradle -Dtoken=userToken -Dspring.config.location=$HOME/.jmailer/application-development.yml :web:test
 ```
