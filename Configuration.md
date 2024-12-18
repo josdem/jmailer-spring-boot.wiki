@@ -10,7 +10,7 @@ email:
   whitelist: http://localhost:8080/
   blacklist: 180.76.15.
   homeRequestURL: http://localhost:8080/
-  factor 0.5
+  factor: 0.5
   spamTokens:
     - one
   spamNames:
