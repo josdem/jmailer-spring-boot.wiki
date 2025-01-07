@@ -31,7 +31,7 @@ management:
 api:
   version: 1.0.0
   title: Spring Boot Swagger
-  basePackage: com.jos.dem.jmailer
+  basePackage: com.josdem.jmailer
   description: Automated JSON API documentation for API's built with Spring
   terms: https://josdem.io/
 ```
