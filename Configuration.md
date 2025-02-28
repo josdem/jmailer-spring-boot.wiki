@@ -4,6 +4,8 @@ In order to run the application you need to create an YAML file called `applicat
 email:
   username: email
   password: password
+  vetlogUsername: vetlogEmail
+  vetlogPassword: vetlogPassword
   subject: Hello from Jmailer!
   contact: joseluis.delacruz@gmail.com
   redirect: https://jmailer.josdem.io/flyer
