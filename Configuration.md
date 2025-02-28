@@ -6,7 +6,6 @@ email:
   password: password
   vetlogUsername: vetlogEmail
   vetlogPassword: vetlogPassword
-  subject: Hello from Jmailer!
   contact: joseluis.delacruz@gmail.com
   redirect: https://jmailer.josdem.io/flyer
   whitelist: http://localhost:8080/
