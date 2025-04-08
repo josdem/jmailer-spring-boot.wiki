@@ -8,12 +8,8 @@ email:
   vetlogPassword: vetlogPassword
   contact: joseluis.delacruz@gmail.com
   redirect: https://jmailer.josdem.io/flyer
-  whitelist: http://localhost:8080/
-  blacklist: 180.76.15.
   homeRequestURL: http://localhost:8080/
   factor: 0.5
-  vetlogSubject: Hello from Vetlog!
-  jmailerSubject: Hello from Jmailer!
   spamTokens:
     - one
   spamNames:
